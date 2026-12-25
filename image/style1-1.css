@@ -1,0 +1,30 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    /* border: 1px solid red; */
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+}
+.logo a{
+    text-decoration: none;
+    color: blue;
+}
+.menu{
+    border: 1px solid red; 
+    display: flex;
+}
+.menu li{
+    list-style: none;
+    margin: 0px 10px;
+}
+.menu li a{
+    text-decoration: none;
+    color: rgb(49, 49, 146);
+    font-weight: bolder;
+}
